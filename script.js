@@ -2,7 +2,7 @@
 const CONTENT = {
   name: "Aditi",
   from: "Sahil",
-  unlockAt: "2026-12-07T00:00:00+05:30",
+  unlockAt: "2026-12-04T00:00:45+05:30",
   testMinutes: 0,       // 0 = the real countdown to 7 December midnight IST. Use 10 to test with a 10-minute timer
   testMode: false,      // true = no countdown at all (for editing)
   cakeName: "Kidu",     // written on the cake
