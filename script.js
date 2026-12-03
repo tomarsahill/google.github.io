@@ -2,8 +2,8 @@
 const CONTENT = {
   name: "Aditi",
   from: "Sahil",
-  unlockAt: "2026-12-04T00:55:45+05:30",
-  testMinutes: 1,       // 0 = the real countdown to 7 December midnight IST. Use 10 to test with a 10-minute timer
+  unlockAt : "2026-12-04T01:15:00+05:30" ,
+  testMinutes: 0,       // 0 = the real countdown to 7 December midnight IST. Use 10 to test with a 10-minute timer
   testMode: false,      // true = no countdown at all (for editing)
   cakeName: "Kidu",     // written on the cake
   music: "audio/angel.mp3",   // plays when the heart starts. Leave "" for no music
